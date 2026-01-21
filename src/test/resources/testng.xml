@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Regression Suite" parallel="methods" thread-count="3">
+    <listeners>
+        <listener class-name="com.framework.reports.TestListener"/>
+    </listeners>
+    
+    <test name="All Tests">
+        <classes>
+            <class name="com.framework.tests.DuckDuckGoTest"/>
+            <class name="com.framework.tests.ApiTest"/>
+            <class name="com.framework.tests.AdvancedUiTest"/>
+            <class name="com.framework.tests.ScrollAndTabTest"/>
+            <class name="com.framework.tests.SlowLoadTest"/>
+        </classes>
+    </test>
+</suite>
