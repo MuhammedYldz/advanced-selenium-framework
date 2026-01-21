@@ -53,6 +53,12 @@ docker-compose up --build
 ### 4. CI/CD (GitHub Actions)
 The project includes a `.github/workflows/maven-test.yml` file that automatically runs tests on every push or pull request to the `main` branch.
 
+### 5. Reports Example
+
+<img width="1800" height="944" alt="Screenshot 2026-01-21 at 22 37 03" src="https://github.com/user-attachments/assets/646ec833-c1ea-41cc-ac84-4eef37818a3e" />
+
+<img width="1800" height="944" alt="Screenshot 2026-01-21 at 22 37 14" src="https://github.com/user-attachments/assets/c2e61a87-b4ff-4342-8677-a6000cf342eb" />
+
 ## 📂 Project Structure
 
 ```
