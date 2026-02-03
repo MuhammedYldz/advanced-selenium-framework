@@ -32,4 +32,8 @@ export class Actor {
     async asks<T>(question: Question<T>): Promise<T> {
         return await question.answeredBy(this);
     }
+
+    async should(assertion: Performable): Promise<void> {
+        await assertion.performAs(this);
+    }
 }
